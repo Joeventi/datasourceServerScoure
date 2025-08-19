@@ -1,0 +1,12 @@
+requests
+numpy==1.24.4
+pandas==1.3.4
+pydantic
+httpx
+openai
+pymongo
+files/localDependence/boosted_insights_python_client-2.1.85-py3-none-any.whl
+jsonref
+matplotlib==3.10.0
+matplotlib-inline==0.1.7
+mplfinance==0.12.10b0
